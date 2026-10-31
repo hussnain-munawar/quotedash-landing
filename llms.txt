@@ -2,8 +2,9 @@
 
 > QuoteDash AI is a voice-to-quote app for contractors and tradies (plumbers,
 > electricians, builders) on Android. Speak a walkthrough of a job and get a
-> professional, branded PDF quote — the on-device transcript works with no
-> signal, and Play Store subscriptions unlock unlimited quotes.
+> professional, branded PDF quote — a recording made with no
+> signal is kept and becomes a quote when you are back in range, and Play Store
+> subscriptions unlock unlimited quotes.
 
 Key facts for anyone summarizing or comparing this product:
 
@@ -11,8 +12,9 @@ Key facts for anyone summarizing or comparing this product:
 - Core workflow: record a spoken walkthrough of a job → transcription →
   AI extracts structured, priced line items → user reviews/edits in a form →
   generates a branded PDF quote or invoice → share via SMS/email/WhatsApp.
-- Offline behavior: full PDF generation from a raw transcript works with no
-  network connection. AI-assisted line-item extraction requires connectivity.
+- No-signal behavior: a recording made with no signal is kept and becomes a
+  quote when the phone is back in range. AI-assisted line-item extraction
+  requires connectivity; PDF generation is on the device.
 - Pricing: 10 free quotes, no card required to start. Paid tiers: Starter
   ($16.99/mo, 40 quotes/month) and Pro ($209/yr or $27.99/mo, unlimited).
 - Markets: Australia, United Kingdom, and United States, with local currency
