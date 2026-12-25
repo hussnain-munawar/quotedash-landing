@@ -1,187 +1,71 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>QuoteDash AI email confirmation</title>
-    <meta
-      name="description"
-      content="Email verification callback for QuoteDash AI."
-    />
-    <style>
-      :root {
-        --bg: #f3f5f7;
-        --panel: #ffffff;
-        --text: #1d2a39;
-        --muted: #5a6777;
-        --border: #dfe6ee;
-        --brand: #153657;
-        --brand-soft: #edf3ff;
-      }
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email confirmation | Voice Invoice &amp; Estimate Maker</title>
+<meta name="description" content="Finishes confirming your email address.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5C400">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voice Invoice &amp; Estimate Maker">
+<meta property="og:title" content="Email confirmation | Voice Invoice &amp; Estimate Maker">
+<meta property="og:description" content="Finishes confirming your email address.">
+<meta property="og:url" content="https://quotedashai.com/auth-callback.html">
+<meta property="og:image" content="https://quotedashai.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=e1f69e03">
+<script>if(!/Android/i.test(navigator.userAgent))document.documentElement.classList.add('web-first');
+</script>
+<script src="/site.js?v=47046ecf" defer></script>
 
-      * { box-sizing: border-box; }
-
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        background: var(--bg);
-        font-family: Inter, "Segoe UI", sans-serif;
-        color: var(--text);
-      }
-
-      .card {
-        width: min(100%, 640px);
-        margin: 24px;
-        background: var(--panel);
-        border: 1px solid var(--border);
-        border-radius: 18px;
-        box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
-        padding: 32px 24px;
-      }
-
-      .eyebrow {
-        margin: 0 0 12px;
-        color: var(--brand);
-        font-size: 12px;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      h1 {
-        margin: 0 0 16px;
-        font-size: clamp(2rem, 3vw, 3rem);
-        line-height: 1.1;
-      }
-
-      p {
-        margin: 0 0 12px;
-        color: var(--muted);
-        font-size: 1.05rem;
-        line-height: 1.6;
-      }
-
-      .actions {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        margin-top: 24px;
-      }
-
-      .button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 46px;
-        padding: 0 20px;
-        border-radius: 999px;
-        background: var(--brand);
-        color: white;
-        text-decoration: none;
-        font-weight: 700;
-      }
-
-      .button.secondary {
-        background: var(--brand-soft);
-        color: var(--brand);
-      }
-
-      .status {
-        display: none;
-        margin-top: 20px;
-        padding: 12px 14px;
-        border-radius: 12px;
-        border: 1px solid var(--border);
-        background: #f8fafc;
-        color: var(--text);
-      }
-
-      .status.visible {
-        display: block;
-      }
-    </style>
-  </head>
-  <body>
-    <main class="card" aria-live="polite">
-      <p class="eyebrow">QuoteDash AI</p>
-      <h1>Email confirmed</h1>
-      <p>
-        Your email has been verified successfully. You can close this tab and
-        return to the app to continue.
-      </p>
-      <p>
-        If the app did not open automatically, open QuoteDash AI on your device
-        and sign in with the same email.
-      </p>
-
-      <div class="actions">
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.quotetap.app">
-          Open app listing
-        </a>
-        <a class="button secondary" href="https://quotedashai.com/">
-          Back to website
-        </a>
-      </div>
-
-      <div id="status" class="status" aria-live="polite">
-        Attempting to reopen QuoteDash AI on this device.
-      </div>
-    </main>
-
-    <script>
-      const statusEl = document.getElementById('status');
-      const params = new URLSearchParams(window.location.search);
-      const hash = new URLSearchParams(window.location.hash.replace(/^#/, ''));
-      const token = params.get('token') || hash.get('token') || hash.get('access_token');
-      const isError = params.get('error') || params.get('error_code') || hash.get('error') || hash.get('error_code');
-
-      if (isError) {
-        document.querySelector('h1').textContent = 'Verification issue';
-        document.querySelector('p').textContent = 'The email confirmation link could not be processed. Please try again from the app or request a new confirmation email.';
-      }
-
-      // Only mobile has a handler registered for this custom scheme
-      // (AndroidManifest.xml's login-callback intent-filter). On desktop,
-      // navigating to it leaves the tab blank with no fallback UI, so the
-      // app-reopen attempt is mobile-only; desktop just shows the static
-      // confirmation above.
-      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-
-      if (isMobile) {
-        const appScheme = 'com.quotetap.app://login-callback';
-        const appLink = new URL(appScheme);
-        const extras = new URLSearchParams();
-
-        for (const [key, value] of params.entries()) {
-          if (value && key !== 'redirect_to' && key !== 'type') {
-            extras.append(key, value);
-          }
-        }
-        for (const [key, value] of hash.entries()) {
-          if (value && key !== 'redirect_to' && key !== 'type') {
-            extras.append(key, value);
-          }
-        }
-
-        if (extras.toString()) {
-          appLink.search = extras.toString();
-        }
-
-        window.setTimeout(() => {
-          statusEl.classList.add('visible');
-          try {
-            window.location.href = appLink.toString();
-          } catch (error) {
-            console.error('Could not reopen app deep link', error);
-          }
-        }, 800);
-      }
-
-      if (!token && !isError) {
-        statusEl.textContent = 'This page was opened after a confirmation request. You can safely close it.';
-      }
-    </script>
-  </body>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="bar">
+<a class="brand" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#1C1B18"/><rect x="19.5" y="10" width="9" height="17" rx="4.5" fill="#F5C400"/><path d="M14.5 23v.5a9.5 9.5 0 0 0 19 0V23M24 33v5.5" fill="none" stroke="#F5C400" stroke-width="3"/></svg><span>Voice Invoice<br>&amp; Estimate Maker</span></a>
+<nav aria-label="Main"><a href="/features.html">Features</a><a href="/guides/">Guides</a><a href="/#pricing">Pricing</a>
+<a class="btn slim" href="https://app.quotedashai.com/" data-cta="webapp" data-pos="header">Open web app</a>
+<a class="btn solid slim" href="https://play.google.com/store/apps/details?id=com.quotetap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dheader" target="_blank" rel="noopener" data-cta="play" data-pos="header">Get the app</a></nav>
+<a class="btn solid slim" href="https://play.google.com/store/apps/details?id=com.quotetap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dheader" target="_blank" rel="noopener" data-cta="play" data-pos="header-phone">Get the app</a>
+<details class="menu"><summary aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></summary>
+<ul><li><a href="/features.html">Features</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="https://app.quotedashai.com/" data-cta="webapp" data-pos="menu">Open web app</a></li></ul></details>
+</div></header>
+<main id="main">
+<section class="plain callback"><div class="prose" aria-live="polite"><h1 id="heading">Email confirmed</h1>
+<p id="message">You can close this tab and go back to the app. If it doesn’t open by itself, open QuoteDash AI on your device and sign in with the same email.</p>
+<p id="status" hidden>Opening the app on this device.</p>
+<p id="web-app" hidden>On a computer? <a href="https://app.quotedashai.com">Sign in to the web app</a>.</p>
+<p>Don’t have the app yet? <a href="https://play.google.com/store/apps/details?id=com.quotetap.app">Get it on Google Play</a>.</p></div></section>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};
+var params=new URLSearchParams(location.search),hash=new URLSearchParams(location.hash.replace(/^#/,''));
+var token=params.get('token')||hash.get('token')||hash.get('access_token');
+var isError=params.get('error')||params.get('error_code')||hash.get('error')||hash.get('error_code');
+if(isError){$('heading').textContent='Verification issue';$('message').textContent='The email confirmation link could not be processed. Please try again from the app or request a new confirmation email.'}
+var isMobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+if(!isMobile)$('web-app').hidden=false;
+// Only phones have the app that answers this address. On a computer it would leave a blank tab.
+if(isMobile){var extras=new URLSearchParams();
+[params,hash].forEach(function(p){p.forEach(function(value,key){if(value&&key!=='redirect_to'&&key!=='type')extras.append(key,value)})});
+var link='com.quotetap.app://login-callback'+(extras.toString()?'?'+extras:'');
+setTimeout(function(){$('status').hidden=false;try{location.href=link}catch(e){console.error('Could not open the app',e)}},800)}
+if(!token&&!isError)$('status').textContent='This page was opened after a confirmation request. You can safely close it.';
+})();
+</script>
+</main>
+<footer><div class="foot">
+<div><p class="name">Voice Invoice &amp; Estimate Maker</p><p>Android and web. No iPhone app yet.</p></div>
+<div><h2>Product</h2><ul><li><a href="/features.html">Features</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#questions">Questions</a></li><li><a href="https://app.quotedashai.com/" data-cta="webapp" data-pos="footer">Web app</a></li><li><a href="https://play.google.com/store/apps/details?id=com.quotetap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dfooter" target="_blank" rel="noopener" data-cta="play" data-pos="footer">Google Play</a></li></ul></div>
+<div><h2>Trades</h2><ul><li><a href="/electricians.html">Electricians</a></li><li><a href="/plumbers.html">Plumbers</a></li><li><a href="/builders.html">Builders</a></li></ul></div>
+<div><h2>Guides</h2><ul><li><a href="/guides/write-a-quote.html">Write a quote</a></li><li><a href="/guides/hourly-rate.html">Set your hourly rate</a></li><li><a href="/guides/markup-vs-margin.html">Markup and margin</a></li><li><a href="/guides/">All guides</a></li></ul></div>
+<div><h2>Help and legal</h2><ul><li><a href="mailto:support@bytebuildsolutions.com">Email support</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li></ul></div>
+</div><p class="legal">© 2026 Byte Build Solutions, Victoria, Australia. Google Play is a trademark of Google LLC. Xero is a trademark of Xero Limited.</p></footer>
+</body>
 </html>

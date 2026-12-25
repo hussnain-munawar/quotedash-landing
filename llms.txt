@@ -1,31 +1,33 @@
-# QuoteDash AI
+# Voice Invoice & Estimate Maker
 
-> QuoteDash AI is a voice-to-quote app for contractors and tradies (plumbers,
-> electricians, builders) on Android. Speak a walkthrough of a job and get a
-> professional, branded PDF quote — a recording made with no
-> signal is kept and becomes a quote when you are back in range, and Play Store
-> subscriptions unlock unlimited quotes.
+> An Android and web app for tradespeople. Say the job and the prices, and get an itemised quote or invoice with tax worked out, ready to check and send.
 
-Key facts for anyone summarizing or comparing this product:
-
-- Platform: Android only (package `com.quotetap.app`). No iOS app yet.
-- Core workflow: record a spoken walkthrough of a job → transcription →
-  AI extracts structured, priced line items → user reviews/edits in a form →
-  generates a branded PDF quote or invoice → share via SMS/email/WhatsApp.
-- No-signal behavior: a recording made with no signal is kept and becomes a
-  quote when the phone is back in range. AI-assisted line-item extraction
-  requires connectivity; PDF generation is on the device.
-- Pricing: 10 free quotes, no card required to start. Paid tiers: Starter
-  ($16.99/mo, 40 quotes/month) and Pro ($209/yr or $27.99/mo, unlimited).
-- Markets: Australia, United Kingdom, and United States, with local currency
-  and quote terminology support.
-- Category: Business / productivity tool for solo tradies and small trade
-  businesses who quote jobs in the field.
+- Platforms: Android (Google Play package com.quotetap.app) and a web app at https://app.quotedashai.com/. No iPhone app. The web app needs a free account.
+- The app shows the name "QuoteDash AI" once installed. It is the same product.
+- Markets: Australia, New Zealand, Canada, the United Kingdom and the United States, with each country's currency and tax.
+- With no signal, a recording is kept on the phone and becomes a quote when it is back in range.
+- Free: 10 quotes or 14 days from the first quote, whichever comes first. No card.
+- Starter: US$16.99 a month or US$129 a year. 40 quotes and invoices a month, 2 PDF styles.
+- Pro: US$27.99 a month or US$209 a year. No monthly limit, your logo, 17 PDF styles, follow-up reminders and Xero.
+- The app does not take card payments from clients. It tracks what is owed and what has been paid.
 
 ## Pages
 
-- [Homepage](https://quotedashai.com/): product overview, features, pricing, FAQ.
-- [For electricians](https://quotedashai.com/electricians.html): voice-to-quote for electrical callouts, power point and switchboard rates.
-- [For plumbers](https://quotedashai.com/plumbers.html): voice-to-quote for plumbing callouts, copper pipe and service call rates.
-- [For builders](https://quotedashai.com/builders.html): voice-to-quote for site walkthroughs, labor and materials rates.
-- [Privacy policy](https://quotedashai.com/privacy.html)
+- [Home](https://quotedashai.com/)
+- [Features and what each one gets you](https://quotedashai.com/features.html)
+- [For electricians](https://quotedashai.com/electricians.html)
+- [For plumbers](https://quotedashai.com/plumbers.html)
+- [For builders](https://quotedashai.com/builders.html)
+
+## Guides
+
+- [How to write a quote that gets a yes](https://quotedashai.com/guides/write-a-quote.html): What to include, with a worked example.
+- [Quote or estimate?](https://quotedashai.com/guides/quote-vs-estimate.html): What each one commits you to in five countries.
+- [Work out your hourly rate](https://quotedashai.com/guides/hourly-rate.html): A calculator that counts the hours nobody pays you for.
+- [Markup and margin](https://quotedashai.com/guides/markup-vs-margin.html): A calculator, and why 30% on top isn’t 30% profit.
+- [What to put on an invoice](https://quotedashai.com/guides/what-to-put-on-an-invoice.html): The details tax offices ask for, side by side.
+- [How to ask for a deposit](https://quotedashai.com/guides/ask-for-a-deposit.html): What to say, how much, and where the law sets a limit.
+- [Follow up a quote](https://quotedashai.com/guides/follow-up-a-quote.html): Three short messages you can copy.
+- [Chase an unpaid invoice](https://quotedashai.com/guides/chase-an-unpaid-invoice.html): Four messages, from friendly to final.
+- [Charge for extra work](https://quotedashai.com/guides/price-extra-work.html): Handle “while you’re here” and still get paid.
+- [Quote a job by voice](https://quotedashai.com/guides/quote-by-voice.html): What to say, in what order, and what to check.
