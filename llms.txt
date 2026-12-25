@@ -7,8 +7,8 @@
 - Markets: Australia, New Zealand, Canada, the United Kingdom and the United States, with each country's currency and tax.
 - With no signal, a recording is kept on the phone and becomes a quote when it is back in range.
 - Free: 10 quotes or 14 days from the first quote, whichever comes first. No card.
-- Starter: US$16.99 a month or US$129 a year. 40 quotes and invoices a month, 2 PDF styles.
-- Pro: US$27.99 a month or US$209 a year. No monthly limit, your logo, 17 PDF styles, follow-up reminders and Xero.
+- Starter: US$16.99 a month or US$129.99 a year. 40 quotes and invoices a month, 2 PDF styles.
+- Pro: US$27.99 a month or US$209.99 a year. No monthly limit, your logo, 17 PDF styles, follow-up reminders and Xero.
 - The app does not take card payments from clients. It tracks what is owed and what has been paid.
 
 ## Pages
