@@ -26,5 +26,9 @@
   Cache-Control: public, max-age=86400
   Content-Type: application/json
 
+# no-transform stops Cloudflare adding its visit counter here: this address carries sign-in tokens.
+/auth-callback.html
+  Cache-Control: no-transform
+
 /*.html
   Cache-Control: public, max-age=0, must-revalidate

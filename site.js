@@ -9,8 +9,6 @@
     });
   }
   d.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[data-cta]');
-    if (a && window.gtag) gtag('event', a.dataset.cta + '_click', { position: a.dataset.pos, page: location.pathname, transport_type: 'beacon' });
     var m = d.querySelector('.menu[open]');
     if (m && (!m.contains(e.target) || e.target.closest('.menu a'))) m.open = false;
   });
