@@ -23,7 +23,7 @@ export default {
       if (index.status !== 404) return index;
     } else {
       const asset = await env.ASSETS.fetch(request);
-      if (asset.status !== 404) return path.endsWith("/index.html") ? redirect(path.slice(0, -10)) : asset;
+      if (asset.status !== 404) return asset;
       if (!path.split("/").pop().includes(".")) {
         for (const target of [path + ".html", path + "/index.html"]) {
           if ((await get(target)).status !== 404) {
