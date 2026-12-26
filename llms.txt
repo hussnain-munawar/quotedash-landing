@@ -3,7 +3,6 @@
 > An Android and web app for tradespeople. Say the job and the prices, and get an itemised quote or invoice with tax worked out, ready to check and send.
 
 - Platforms: Android (Google Play package com.quotetap.app) and a web app at https://app.quotedashai.com/. No iPhone app. The web app needs a free account.
-- The app shows the name "QuoteDash AI" once installed. It is the same product.
 - Markets: Australia, New Zealand, Canada, the United Kingdom and the United States, with each country's currency and tax.
 - With no signal, a recording is kept on the phone and becomes a quote when it is back in range.
 - Free: 10 quotes or 14 days from the first quote, whichever comes first. No card.
@@ -29,5 +28,6 @@
 - [How to ask for a deposit](https://quotedashai.com/guides/ask-for-a-deposit.html): What to say, how much, and where the law sets a limit.
 - [Follow up a quote](https://quotedashai.com/guides/follow-up-a-quote.html): Three short messages you can copy.
 - [Chase an unpaid invoice](https://quotedashai.com/guides/chase-an-unpaid-invoice.html): Four messages, from friendly to final.
+- [Change order template](https://quotedashai.com/guides/change-order-template.html): PDF, Word and Excel. No sign-up.
 - [Charge for extra work](https://quotedashai.com/guides/price-extra-work.html): Handle “while you’re here” and still get paid.
 - [Quote a job by voice](https://quotedashai.com/guides/quote-by-voice.html): What to say, in what order, and what to check.
