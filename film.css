@@ -4,7 +4,7 @@
 .film main{overflow:clip}
 .film .top{background:linear-gradient(rgb(8 10 14/.78),transparent);position:fixed;inset:0 0 auto;z-index:7;color:var(--bone);transition:background .3s}
 .film .top .bar{transition:padding .3s}
-.film .top.stuck,.film.plain .top{background:#0D0E10}
+.film .top.stuck,.film.plain .top{background:#0D0E10;transition:none}
 .film .top.stuck .bar{padding-block:9px}
 .reel-line{position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--lamp);transform:scaleX(0);transform-origin:left}
 .film :is(section,h2,div)[id]{scroll-margin-top:74px}
