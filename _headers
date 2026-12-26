@@ -22,6 +22,15 @@
 /site.js
   Cache-Control: public, max-age=86400
 
+/film.css
+  Cache-Control: public, max-age=86400
+
+/film.js
+  Cache-Control: public, max-age=86400
+
+/sky.js
+  Cache-Control: public, max-age=86400
+
 /.well-known/assetlinks.json
   Cache-Control: public, max-age=86400
   Content-Type: application/json

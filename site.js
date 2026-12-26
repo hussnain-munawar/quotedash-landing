@@ -73,13 +73,18 @@
   d.querySelectorAll('form.calc').forEach(function (f) {
     var v = function (n) { return Math.max(0, parseFloat(f.elements[n].value) || 0); };
     var out = function (n, s) { f.querySelector('[data-out=' + n + ']').textContent = s; };
+    // The answer as a picture: cost against what you keep, or billed hours against the rest of the week.
+    var pic = d.createElement('div'); pic.className = 'calcbar'; pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = '<i></i><b></b>'; f.appendChild(pic);
+    var share = function (n, a, b) { n = Math.max(0, Math.min(100, n)); pic.firstChild.style.width = n + '%'; pic.firstChild.textContent = n > 12 ? a : ''; pic.lastChild.textContent = n < 88 ? b : ''; };
     var run = f.dataset.calc === 'markup' ? function () {
       var cost = v('cost'), price = cost * (1 + v('markup') / 100);
       out('price', fmt(price)); out('profit', fmt(price - cost));
+      share(price ? cost / price * 100 : 100, 'Your cost', 'You keep');
       out('margin', (price ? (price - cost) / price * 100 : 0).toFixed(1) + '%');
     } : function () {
       var hours = Math.max(0, 52 - v('off')) * v('hours'), need = v('pay') + v('costs');
       var base = hours ? need / hours : 0;
+      share(need ? v('pay') / need * 100 : 0, 'Your pay', 'Business');
       out('hours', fmt(Math.round(hours)).slice(0, -3));
       out('even', fmt(base)); out('rate', fmt(base * (1 + v('profit') / 100)));
     };

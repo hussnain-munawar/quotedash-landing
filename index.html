@@ -6,7 +6,7 @@
 <title>Voice Invoice &amp; Estimate Maker: say the job, send the quote</title>
 <meta name="description" content="Say the job and the prices. Get an itemised quote or invoice with your tax worked out, ready to check and send. On Android and in your browser. 10 free quotes, no card.">
 <link rel="canonical" href="https://quotedashai.com/">
-<meta name="theme-color" content="#F5C400">
+<meta name="theme-color" content="#0B0C0E">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website">
@@ -21,11 +21,14 @@
 <link rel="preload" href="/assets/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v=e1f69e03">
+<link rel="stylesheet" href="/film.css?v=8a95e64a">
 <script>if(!/Android/i.test(navigator.userAgent))document.documentElement.classList.add('web-first');</script>
-<script src="/site.js?v=d39e6565" defer></script>
+<script src="/site.js?v=a1e20da2" defer></script>
+<script src="/film.js?v=25703c0d" defer></script>
+<script src="/sky.js?v=d5ea3f66" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://quotedashai.com/#org","name":"Byte Build Solutions","url":"https://quotedashai.com/","email":"support@bytebuildsolutions.com"},{"@type":"WebSite","@id":"https://quotedashai.com/#site","url":"https://quotedashai.com/","name":"Voice Invoice & Estimate Maker","publisher":{"@id":"https://quotedashai.com/#org"}},{"@type":"SoftwareApplication","@id":"https://quotedashai.com/#app","name":"Voice Invoice & Estimate Maker","url":"https://quotedashai.com/","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","publisher":{"@id":"https://quotedashai.com/#org"},"image":"https://quotedashai.com/assets/share.png","description":"Say the job and the prices, and get an itemised quote or invoice with tax worked out, ready to check and send.","offers":[{"@type":"Offer","name":"Free: 10 quotes or 14 days","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Starter, monthly","price":"16.99","priceCurrency":"USD"},{"@type":"Offer","name":"Pro, monthly","price":"27.99","priceCurrency":"USD"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What happens after my free quotes?","acceptedAnswer":{"@type":"Answer","text":"You can make 10 quotes, or use the app for 14 days from your first quote, whichever comes first. After that, new quotes need a paid plan. Nothing is charged until you choose a plan in Google Play, because we never ask for a card up front."}},{"@type":"Question","name":"What if there’s no signal on site?","acceptedAnswer":{"@type":"Answer","text":"Record the job as normal. The recording waits on your phone and becomes a quote when you’re back in range."}},{"@type":"Question","name":"What if it hears me wrong?","acceptedAnswer":{"@type":"Answer","text":"You check every quote before it goes out. Tap a line to change it, or say the right price while you’re still talking and it uses that one."}},{"@type":"Question","name":"Is there an iPhone app?","acceptedAnswer":{"@type":"Answer","text":"Not yet. You can sign in to the web app from a browser instead."}},{"@type":"Question","name":"What do I need for the web app?","acceptedAnswer":{"@type":"Answer","text":"A free account and an up-to-date browser. Use the same sign-in on your phone and computer and your quotes, clients and prices are in both."}},{"@type":"Question","name":"How does my voice become a quote?","acceptedAnswer":{"@type":"Answer","text":"Speech recognition turns the recording into text. The app then sorts the text into lines, quantities and prices, and the app works out the tax and total. It can make mistakes, so read it before you send it. The privacy page names the companies that process your words."}},{"@type":"Question","name":"Where is my data kept?","acceptedAnswer":{"@type":"Answer","text":"On your device, and in your account on our servers so it syncs and can be restored. We don’t save voice recordings on our servers. You can export your data or delete your account in the app."}},{"@type":"Question","name":"Can I cancel?","acceptedAnswer":{"@type":"Answer","text":"Yes, any time, in Google Play under Payments and subscriptions. You keep your plan until the end of the period you’ve paid for."}}]}]}</script>
 </head>
-<body>
+<body class="film world">
 <a class="skip" href="#main">Skip to the page</a>
 <header class="top"><div class="bar">
 <a class="brand" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#1C1B18"/><rect x="19.5" y="10" width="9" height="17" rx="4.5" fill="#F5C400"/><path d="M14.5 23v.5a9.5 9.5 0 0 0 19 0V23M24 33v5.5" fill="none" stroke="#F5C400" stroke-width="3"/></svg><span>Voice Invoice<br>&amp; Estimate Maker</span></a>
@@ -35,10 +38,11 @@
 <a class="btn solid slim" href="https://play.google.com/store/apps/details?id=com.quotetap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dheader" target="_blank" rel="noopener" data-cta="play" data-pos="header-phone">Get the app</a>
 <details class="menu"><summary aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></summary>
 <ul><li><a href="/features.html">Features</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="https://app.quotedashai.com/" data-cta="webapp" data-pos="menu">Open web app</a></li></ul></details>
-</div></header>
+</div><i class="reel-line" aria-hidden="true"></i></header>
+<canvas class="sky" aria-hidden="true"></canvas><canvas class="fx" aria-hidden="true"></canvas><p class="clock off" aria-hidden="true"></p>
 <main id="main">
-<section class="hero">
-<div class="hero-copy"><h1>Say the job. Send the quote before you leave.</h1>
+<section class="hero" data-scene="pin" data-hour="16.8667"><div class="stage">
+<div class="hero-copy"><p class="slug">4:52 pm, still on site</p><h1>Say the job. Send the quote before you leave.</h1>
 <p class="lede">Talk through the work and the prices. You get an itemised quote with your tax worked out, ready to check and send.</p>
 <div class="btns"><a class="btn play solid" href="https://play.google.com/store/apps/details?id=com.quotetap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dhero" target="_blank" rel="noopener" data-cta="play" data-pos="hero">Get it on Google Play</a><a class="btn web " href="https://app.quotedashai.com/" data-cta="webapp" data-pos="hero">Try it in your browser</a></div>
 <p class="note">Free account, no card. 10 quotes or 14 days, then plans from US$16.99 a month.</p></div>
@@ -57,78 +61,79 @@
 <tr class="sum done" data-at="11196"><td class="taxname">GST 10%</td><td class="money tax">322.00</td></tr>
 <tr class="total done" data-at="11196"><td>Total</td><td class="money grand" aria-live="polite">A$3,542.00</td></tr>
 </tbody></table><p class="example">Example quote. Pick a country to see its currency and tax.</p></div></figure>
-</section>
+</div></section>
 
-<section class="site-job"><h2>Tonight’s paperwork is already done.</h2>
-<div class="split"><div class="shot cut"><img src="/assets/app/job.webp" width="640" height="1212" loading="lazy" decoding="async" alt="A job in the app with its quote, price and next step"></div>
+<section class="site-job" data-scene="pin" data-hour="17.0834" data-van><div class="cam"><p class="slug">5:05 pm, in the van</p><h2>Tonight’s paperwork is already done.</h2>
 <ul class="says">
-<li><h3>Get it wrong out loud.</h3><p>Say the right price and it uses that one. You don’t have to start again.</p></li>
-<li><h3>Lose signal, keep the job.</h3><p>The recording waits on your phone and becomes a quote when you’re back in range.</p></li>
-<li><h3>Say the item, get your price.</h3><p>Your price book fills in what you charge, so you’re not guessing in someone’s hallway.</p></li>
+<li><div class="act a-say" aria-hidden="true"><div class="wave"><i style="--h:40%;--i:0"></i><i style="--h:96%;--i:1"></i><i style="--h:25%;--i:2"></i><i style="--h:79%;--i:3"></i><i style="--h:31%;--i:4"></i><i style="--h:44%;--i:5"></i><i style="--h:80%;--i:6"></i><i style="--h:66%;--i:7"></i><i style="--h:71%;--i:8"></i><i style="--h:56%;--i:9"></i><i style="--h:55%;--i:10"></i><i style="--h:30%;--i:11"></i><i style="--h:91%;--i:12"></i><i style="--h:23%;--i:13"></i><i style="--h:88%;--i:14"></i><i style="--h:19%;--i:15"></i><i style="--h:49%;--i:16"></i><i style="--h:69%;--i:17"></i><i style="--h:66%;--i:18"></i><i style="--h:73%;--i:19"></i><i style="--h:68%;--i:20"></i><i style="--h:51%;--i:21"></i><i style="--h:18%;--i:22"></i><i style="--h:84%;--i:23"></i><i style="--h:21%;--i:24"></i><i style="--h:94%;--i:25"></i><i style="--h:27%;--i:26"></i><i style="--h:55%;--i:27"></i></div><p class="hear">“Power points, <s>two ten</s>, no, <b>two forty</b>.”</p><p class="ln"><span>Double power points</span><span class="money">240.00</span></p></div><h3>Get it wrong out loud.</h3><p>Say the right price and it uses that one. You don’t have to start again.</p></li>
+<li><div class="act a-keep" aria-hidden="true"><div class="rec"><div class="mast"><i></i><i></i><i></i><i></i></div><div class="wave"><i style="--h:40%;--i:0"></i><i style="--h:96%;--i:1"></i><i style="--h:25%;--i:2"></i><i style="--h:79%;--i:3"></i><i style="--h:31%;--i:4"></i><i style="--h:44%;--i:5"></i><i style="--h:80%;--i:6"></i><i style="--h:66%;--i:7"></i><i style="--h:71%;--i:8"></i><i style="--h:56%;--i:9"></i><i style="--h:55%;--i:10"></i><i style="--h:30%;--i:11"></i><i style="--h:91%;--i:12"></i><i style="--h:23%;--i:13"></i><i style="--h:88%;--i:14"></i><i style="--h:19%;--i:15"></i><i style="--h:49%;--i:16"></i><i style="--h:69%;--i:17"></i><i style="--h:66%;--i:18"></i><i style="--h:73%;--i:19"></i><i style="--h:68%;--i:20"></i><i style="--h:51%;--i:21"></i><i style="--h:18%;--i:22"></i><i style="--h:84%;--i:23"></i><i style="--h:21%;--i:24"></i><i style="--h:94%;--i:25"></i><i style="--h:27%;--i:26"></i><i style="--h:55%;--i:27"></i></div></div><p class="chip wait"><span></span>Recording kept on this phone</p><p class="chip back"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M6 3h12v18H6zM6 8h12M9 12h6M9 16h4"/></svg>Back in range. Quote ready.</p></div><h3>Lose signal, keep the job.</h3><p>The recording waits on your phone and becomes a quote when you’re back in range.</p></li>
+<li><div class="act a-book" aria-hidden="true"><p class="hear">“Safety switch.”</p><p class="ln"><span>LED downlight</span><span class="money">65.00</span></p><p class="ln hit"><span>Safety switch</span><span class="money">185.00</span></p><p class="ln"><span>Labour, an hour</span><span class="money">110.00</span></p></div><h3>Say the item, get your price.</h3><p>Your price book fills in what you charge, so you’re not guessing in someone’s hallway.</p></li>
 </ul></div></section>
 
-<section class="plaster styles"><h2>Look like the bigger business.</h2>
+<section class="styles" data-scene data-hour="17.2" data-tilt=".7"><h2>Look like the bigger business.</h2>
 <p class="lede">Same job, same price, 17 styles to choose from. Add your logo and nobody can tell you wrote it in the van.</p>
 <ul class="reel" tabindex="0" aria-label="Quote styles, scroll sideways"><li><img src="/assets/pdf/navy-corner-flag.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Navy Corner Flag style"></li><li><img src="/assets/pdf/amber-wedge-header.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Amber Wedge style"></li><li><img src="/assets/pdf/elegant-serif-minimal.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Elegant Serif style"></li><li><img src="/assets/pdf/teal-arrow-corporate.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Teal Arrow style"></li><li><img src="/assets/pdf/sidebar-botanical.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Sidebar Botanical style"></li><li><img src="/assets/pdf/crimson-corner-corporate.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Crimson Corner style"></li><li><img src="/assets/pdf/royal-blue-studio.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Royal Blue Studio style"></li><li><img src="/assets/pdf/ring-mark-bold.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Ring Mark style"></li><li><img src="/assets/pdf/violet-ribbon-edge.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Violet Ribbon style"></li><li><img src="/assets/pdf/beige-minimalist.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Beige Minimalist style"></li><li><img src="/assets/pdf/diagonal-corporate.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Diagonal style"></li><li><img src="/assets/pdf/teal-facet-banner.webp" width="640" height="670" loading="lazy" decoding="async" alt="The same quote in the Teal Facet style"></li></ul></section>
 
-<section class="yes"><div><h2>Give them three prices. Get a yes on the spot.</h2>
+<section class="yes" data-scene data-hour="17.3334" data-tilt=".5" data-van-end><div data-rise><p class="slug">5:20 pm, at the client’s door</p><h2>Give them three prices. Get a yes on the spot.</h2>
 <p class="lede">Good, better and best on one quote, so they’re choosing which job, not whether to hire you.</p>
 <p class="lede">They sign on your phone, or accept from the link you send.</p></div>
-<div class="shot cut"><img src="/assets/app/options.webp" width="640" height="1212" loading="lazy" decoding="async" alt="Good, better and best options on one quote"></div><div class="shot cut low"><img src="/assets/app/sign.webp" width="640" height="1212" loading="lazy" decoding="async" alt="A client signing a quote on the phone screen"></div></section>
+<div class="porch"><div class="doorway" aria-hidden="true"><i class="leaf"></i></div><div class="shot one"><img src="/assets/app/options.webp" width="640" height="1212" loading="lazy" decoding="async" alt="Good, better and best options on one quote"></div><div class="shot two"><img src="/assets/app/sign.webp" width="640" height="1212" loading="lazy" decoding="async" alt="A client signing a quote on the phone screen"></div>
+<div class="signed" data-art aria-hidden="true"><svg viewBox="0 0 520 130"><path pathLength="1" d="M14 92C30 60 52 22 66 26S50 108 66 108S100 46 118 44S110 96 126 98S152 58 170 58S162 92 180 92S214 66 230 64C244 62 252 20 266 18S252 96 268 94S308 30 326 30S314 90 334 90S362 60 376 62S366 88 380 88S412 62 428 62S424 84 442 84C462 84 486 66 508 48"/></svg><b>Accepted</b></div></div></section>
 
-<section class="plaster"><h2>Stop giving work away.</h2>
-<div class="catch"><div><p>Labour, 4 hours at <s>95.00</s> 110.00</p><p class="loss">You nearly lost A$60.00 on this job.</p></div>
+<section class="check" data-hour="19.2" data-tilt="1"><h2 data-rise>Stop giving work away.</h2>
+<div class="tape" data-art aria-hidden="true"><span class="case"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.5 12l2.5 2.5L16 9.5"/></svg></span><div class="blade"><span style="left:12.5%">85</span><span style="left:25%">90</span><span style="left:37.5%" class="low">95</span><span style="left:50%">100</span><span style="left:62.5%">105</span><span style="left:75%" class="usual">110</span><span style="left:87.5%">115</span><i class="low">You said 95</i><i class="usual">You charge 110</i></div></div>
+<div class="catch" data-rise><div><p>Labour, 4 hours at <s>95.00</s> 110.00</p><p class="loss">You nearly lost A$60.00 on this job.</p></div>
 <p class="lede">If a price is lower than you normally charge, the app says so before the client sees it.</p></div>
-<dl class="rows"><div><dt>“While you’re here, could you…”</dt><dd>Price the extra as a variation and get it agreed in writing. Then it’s paid work, not a favour.</dd></div>
-<div><dt>Supplier put prices up?</dt><dd>Bring in the supplier’s invoice and your costs are up to date, so your next quote isn’t priced on last year.</dd></div></dl></section>
+<dl class="rows"><div data-lit><dt><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 3h10l4 4v14H5zM12 10v7M8.5 13.5h7"/></svg></span>“While you’re here, could you…”</dt><dd>Price the extra as a variation and get it agreed in writing. Then it’s paid work, not a favour.</dd></div>
+<div data-lit><dt><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M2 6h11v11H2zM13 10h5l4 4v3h-9M6.5 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17.5 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></span>Supplier put prices up?</dt><dd>Bring in the supplier’s invoice and your costs are up to date, so your next quote isn’t priced on last year.</dd></div></dl></section>
 
-<section class="owed"><h2>Know who owes you, and how much.</h2>
+<section class="owed" data-hour="21.1667" data-tilt="1"><div><p class="slug">9:10 pm, at the kitchen table</p><h2 data-rise>Know who owes you, and how much.</h2>
 <p class="lede">Turn the accepted quote into an invoice without retyping it. Then see at a glance who to ring.</p>
-<table><caption class="sr">Example client balances</caption><tbody>
-<tr><th scope="row">Dave</th><td class="money">A$395.00</td><td class="late">Overdue</td></tr>
-<tr><th scope="row">Harlow Plumbing</th><td class="money">A$300.00</td><td class="late">Overdue</td></tr>
-<tr><th scope="row">Marcus Vance</th><td class="money">A$3,542.00</td><td class="ok">Paid</td></tr></tbody></table>
-<p class="big">A$695.00<small>owed to you</small></p></section>
+<p class="big" data-rise>A$695.00<small>owed to you</small></p></div>
+<div class="tabletop" data-art><svg class="lamp" viewBox="0 0 200 150" aria-hidden="true"><path d="M100 0v62"/><path class="shade" d="M74 62h52l48 74H26z"/><ellipse cx="100" cy="137" rx="30" ry="9"/></svg>
+<ul class="slips" aria-label="Example client balances"><li><span>Dave</span><span class="money">A$395.00</span><b class="late">Overdue</b></li><li><span>Harlow Plumbing</span><span class="money">A$300.00</span><b class="late">Overdue</b></li><li><span>Marcus Vance</span><span class="money">A$3,542.00</span><b class="ok">Paid</b></li></ul></div></section>
 
-<section class="ink kept"><div><h2>You quoted A$3,220. You kept A$1,768.50.</h2>
+<section class="kept" data-hour="23" data-tilt="1"><div data-rise><h2>You quoted A$3,220. You kept A$1,768.50.</h2>
 <p class="lede">Take a photo of each receipt, or just say what you spent. You’ll know which jobs are worth taking again. Your client never sees any of it.</p></div>
-<table class="ledger"><caption class="sr">Example job profit</caption><tbody>
+<div class="printer" data-art><table class="ledger"><caption class="sr">Example job profit</caption><tbody>
 <tr><th scope="row">Quoted, before GST</th><td class="money">3,220.00</td></tr>
 <tr><th scope="row">Materials<small>Three supplier receipts, before GST</small></th><td class="money">−1,451.50</td></tr></tbody>
-<tfoot><tr><th scope="row">Left for you</th><td>A$1,768.50</td></tr><tr class="own"><th scope="row" colspan="2">Before your own time</th></tr></tfoot></table></section>
+<tfoot><tr><th scope="row">Left for you</th><td>A$1,768.50</td></tr><tr class="own"><th scope="row" colspan="2">Before your own time</th></tr></tfoot></table></div>
+<div class="moneybar" data-art aria-hidden="true"><i>Materials<b>A$1,451.50</b></i><i>Left for you<b>A$1,768.50</b></i></div></section>
 
-<section class="yellow webapp"><h2>Start in the driveway. Finish at the kitchen table.</h2>
+<div class="sunrise" data-scene="hold" data-hour="29.3" data-hour-end="31"><div><p><b class="wake">7:00 am</b>next morning</p><div class="in-sun" aria-hidden="true"><p><b class="wake">7:00 am</b>next morning</p></div></div></div>
+<section class="yellow webapp" data-scene data-hour="31"><h2>Start in the driveway. Finish at the kitchen table.</h2>
 <div><p class="lede">Every quote, client and price is on your computer too. Use a real keyboard and a big screen when you want one.</p>
 <a class="btn web solid" href="https://app.quotedashai.com/" data-cta="webapp" data-pos="webapp">Open the web app</a><p class="note">You need a free account. Sign in with the same one on your phone.</p></div>
 <div class="desk"><div class="browser"><p>app.quotedashai.com</p><img src="/assets/app/web-jobs.webp" srcset="/assets/app/web-jobs-800.webp 800w, /assets/app/web-jobs.webp 1600w" sizes="(max-width:820px) 600px, 900px" width="1600" height="1125" loading="lazy" decoding="async" alt="The web app showing a list of jobs, their prices and what’s owed"></div>
 <div class="shot pocket"><img src="/assets/app/home.webp" width="640" height="1119" loading="lazy" decoding="async" alt="The same account on a phone"></div></div></section>
 
-<section><h2>Price it, write it, get paid for it.</h2>
-<ul class="links"><li><a href="/guides/write-a-quote.html"><span class="h3">How to write a quote that gets a yes</span><p>What to include, with a worked example.</p></a></li>
-<li><a href="/guides/hourly-rate.html"><span class="h3">Work out your hourly rate</span><p>A calculator that counts the hours nobody pays you for.</p></a></li>
-<li><a href="/guides/markup-vs-margin.html"><span class="h3">Markup and margin</span><p>A calculator, and why 30% on top isn’t 30% profit.</p></a></li>
-<li><a href="/guides/chase-an-unpaid-invoice.html"><span class="h3">Overdue invoice reminders</span><p>Reminder emails and a debt collection letter.</p></a></li></ul>
-<p><a class="more" href="/guides/">Read all ten guides</a></p>
+<div class="daylight"><div class="morning" aria-hidden="true"><canvas></canvas></div><section class="day" data-hour="31.4"><h2 data-rise>Price it, write it, get paid for it.</h2>
+<ul class="links"><li data-lit><a href="/guides/write-a-quote.html"><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 17c3-8 5-11 6-10s-3 9-1 9 3-5 5-5-1 5 1 5 3-2 4-2M3 21h18"/></svg></span><span class="h3">How to write a quote that gets a yes</span><p>What to include, with a worked example.</p></a></li>
+<li data-lit><a href="/guides/hourly-rate.html"><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l4 2"/></svg></span><span class="h3">Work out your hourly rate</span><p>A calculator that counts the hours nobody pays you for.</p></a></li>
+<li data-lit><a href="/guides/markup-vs-margin.html"><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 19L19 5M7.5 10a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM16.5 19a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span><span class="h3">Markup and margin</span><p>A calculator, and why 30% on top isn’t 30% profit.</p></a></li>
+<li data-lit><a href="/guides/chase-an-unpaid-invoice.html"><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><span class="h3">Overdue invoice reminders</span><p>Reminder emails and a debt collection letter.</p></a></li></ul>
+<p><a class="more" href="/guides/">Read all fourteen guides</a></p>
 <p class="trades">See an example job for <a href="/electricians.html">electricians</a>, <a href="/plumbers.html">plumbers</a>, <a href="/builders.html">builders</a>, <a href="/painters.html">painters</a> or <a href="/hvac.html">HVAC</a>.</p></section>
 
-<section class="plaster" id="pricing"><h2>Free to start. One flat price after that.</h2>
-<div class="plans">
-<div><h3>Free</h3><p class="big">US$0</p><p class="muted">10 quotes or 14 days</p><ul><li>No card needed</li><li>Starts with your first quote</li><li>Ends at whichever comes first</li></ul></div>
-<div><h3>Starter</h3><p class="big">US$16.99<span>a month</span></p><p class="muted">or US$129.99 a year</p><ul><li>40 quotes and invoices a month</li><li>2 PDF styles</li></ul></div>
-<div><h3>Pro</h3><p class="big">US$27.99<span>a month</span></p><p class="muted">or US$209.99 a year</p><ul><li>No monthly limit</li><li>Your logo and all 17 styles</li><li>Reminders to follow up</li><li>Xero connection</li></ul></div>
+<section class="day" id="pricing" data-hour="31.75"><h2 data-rise>Free to start. One flat price after that.</h2>
+<div class="plans" data-art>
+<div><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 3h8l10 10-8 8L3 11zM7.5 7.5h.01"/></svg></span><h3>Free</h3><p class="big">US$0</p><p class="muted">10 quotes or 14 days</p><ul><li>No card needed</li><li>Starts with your first quote</li><li>Ends at whichever comes first</li></ul></div>
+<div><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M6 3h12v18H6zM6 8h12M9 12h6M9 16h4"/></svg></span><h3>Starter</h3><p class="big">US$16.99<span>a month</span></p><p class="muted">or US$129.99 a year</p><ul><li>40 quotes and invoices a month</li><li>2 PDF styles</li></ul></div>
+<div class="pro"><span class="win"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg></span><h3>Pro</h3><p class="big">US$27.99<span>a month</span></p><p class="muted">or US$209.99 a year</p><ul><li>No monthly limit</li><li>Your logo and all 17 styles</li><li>Reminders to follow up</li><li>Xero connection</li></ul></div>
 </div>
 <div class="after"><p>Google Play shows the price in your currency.</p><p>Plans are bought in the Android app and work on the web too.</p></div></section>
 
-<section class="plaster" id="questions" style="padding-top:0"><h2>Before you install</h2><div class="faq"><details><summary>What happens after my free quotes?</summary><p>You can make 10 quotes, or use the app for 14 days from your first quote, whichever comes first. After that, new quotes need a paid plan. Nothing is charged until you choose a plan in Google Play, because we never ask for a card up front.</p></details>
+<section class="day" id="questions" data-hour="32"><h2 data-rise>Before you install</h2><div class="faq"><details><summary>What happens after my free quotes?</summary><p>You can make 10 quotes, or use the app for 14 days from your first quote, whichever comes first. After that, new quotes need a paid plan. Nothing is charged until you choose a plan in Google Play, because we never ask for a card up front.</p></details>
 <details><summary>What if there’s no signal on site?</summary><p>Record the job as normal. The recording waits on your phone and becomes a quote when you’re back in range.</p></details>
 <details><summary>What if it hears me wrong?</summary><p>You check every quote before it goes out. Tap a line to change it, or say the right price while you’re still talking and it uses that one.</p></details>
 <details><summary>Is there an iPhone app?</summary><p>Not yet. You can sign in to the web app from a browser instead.</p></details>
 <details><summary>What do I need for the web app?</summary><p>A free account and an up-to-date browser. Use the same sign-in on your phone and computer and your quotes, clients and prices are in both.</p></details>
 <details><summary>How does my voice become a quote?</summary><p>Speech recognition turns the recording into text. The app then sorts the text into lines, quantities and prices, and the app works out the tax and total. It can make mistakes, so read it before you send it. The <a href="/privacy.html">privacy page</a> names the companies that process your words.</p></details>
 <details><summary>Where is my data kept?</summary><p>On your device, and in your account on our servers so it syncs and can be restored. We don’t save voice recordings on our servers. You can export your data or delete your account in the app.</p></details>
-<details><summary>Can I cancel?</summary><p>Yes, any time, in Google Play under Payments and subscriptions. You keep your plan until the end of the period you’ve paid for.</p></details></div></section>
+<details><summary>Can I cancel?</summary><p>Yes, any time, in Google Play under Payments and subscriptions. You keep your plan until the end of the period you’ve paid for.</p></details></div></section></div>
 <section class="yellow close"><div><h2>Quote the next one out loud.</h2><div class="btns"><a class="btn play solid" href="https://play.google.com/store/apps/details?id=com.quotetap.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dclose" target="_blank" rel="noopener" data-cta="play" data-pos="close">Get it on Google Play</a><a class="btn web " href="https://app.quotedashai.com/" data-cta="webapp" data-pos="close">Try it in your browser</a></div><p class="note">Free account, no card. 10 quotes or 14 days.</p></div>
-<div class="qr"><img src="/assets/play-qr.svg" width="176" height="176" loading="lazy" alt="QR code for the Google Play page"><p>Scan to get the app</p></div></section>
+<div class="qr"><img src="/assets/play-qr.svg" width="176" height="176" loading="lazy" alt="QR code for the Google Play page"><p>Scan to get the app</p></div><div class="road" data-art data-rate=".45" aria-hidden="true"><svg class="van" viewBox="0 0 170 104" aria-hidden="true"><path class="body" d="M4 90V36q0-8 10-8h86l26 28 24 8q8 3 8 12v14z"/><path d="M12 20h84M18 14h84M24 20v-6M84 20v-6"/><path class="glass" d="M98 36l21 22H98z"/><g class="wheel"><circle cx="36" cy="90" r="13"/><path d="M28 90h16"/></g><g class="wheel"><circle cx="126" cy="90" r="13"/><path d="M118 90h16"/></g></svg></div></section>
 </main>
 <footer><div class="foot">
 <div><p class="name">Voice Invoice &amp; Estimate Maker</p><p>Android and web. No iPhone app yet.</p></div>
